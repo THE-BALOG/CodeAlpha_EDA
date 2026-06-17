@@ -102,6 +102,32 @@ including mean, min, max, unique value counts, and top categories.
 
 ---
 
+## EDA Visualizations
+
+### Chart 1 — Top 10 Best-Selling Games of All Time
+![Top 10 Games](docs/chart1_top10_games.png)
+
+> Wii Sports dominates with 82.74M in global sales. 
+> All top 10 titles are published by Nintendo.
+
+---
+
+### Chart 2 — Total Global Sales by Genre
+![Sales by Genre](docs/chart2_sales_by_genre.png)
+
+> Action games lead in total sales volume across all years.
+> Sports and Shooter genres follow closely behind.
+
+---
+
+### Chart 3 — Global Sales Trend by Year (1980–2020)
+![Sales Trend](docs/chart3_sales_trend.png)
+
+> Industry sales peaked in the late 2000s driven by Wii and DS hardware.
+> A sharp decline follows as digital sales (not captured here) took over.
+
+---
+
 ## SQL Query Highlights
 
 **Top 10 Best-Selling Games:**
